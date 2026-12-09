@@ -1,7 +1,7 @@
 
 # Hi, I'm Sumit Sonawane
 
-Full Stack Developer with 2+ years of professional experience building web applications, backend services, and scalable application architectures.
+Full Stack Developer with professional experience building web applications, backend services, and scalable application architectures.
 
 I enjoy understanding business problems, researching technical solutions, and building reliable software from concept to production.
 
